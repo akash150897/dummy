@@ -6,7 +6,7 @@ export default function Testimonials() {
       name: 'Sarah Johnson',
       role: 'CEO, TechStart Inc.',
       content: 'Working with this team was an absolute pleasure. They delivered our project on time and exceeded all our expectations. The attention to detail and professionalism was outstanding.',
-      rating: 5,
+      rating: 4.5,
       company: 'TechStart Inc.',
     },
     {
