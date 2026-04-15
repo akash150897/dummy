@@ -1,4 +1,4 @@
-import { Star, Quote, useEffect } from 'lucide-react';
+import { Star, Quote } from 'lucide-react';
 
 export default function Testimonials() {
   const testimonials = [
