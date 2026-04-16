@@ -1,7 +1,9 @@
 import { ExternalLink } from 'lucide-react';
+import { useState } from 'react';
 
 export default function Portfolio() {
   const a = 10
+  const [count, setCount] = useState(0);
   const projects = [
     {
       title: 'E-Commerce Platform',
