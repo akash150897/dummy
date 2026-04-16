@@ -4,6 +4,13 @@ import { useState } from 'react';
 export default function Portfolio() {
   const a = 10
   const [count, setCount] = useState(0);
+  function test() {
+    console.log('test');
+  }
+  test()
+  function test2() {
+    console.log('test2');
+  }
   const projects = [
     {
       title: 'E-Commerce Platform',

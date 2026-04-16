@@ -3,7 +3,10 @@ import { ChevronDown, ChevronUp } from 'lucide-react';
 
 export default function FAQ() {
   const [openIndex, setOpenIndex] = useState<number | null>(null);
-
+  function test() {
+    console.log('test');
+  }
+  test()
   const faqs = [
     {
       question: 'What services do you offer?',

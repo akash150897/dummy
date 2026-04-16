@@ -1,6 +1,10 @@
 import { Star, Quote } from 'lucide-react';
 
 export default function Testimonials() {
+  function test() {
+    console.log('test');
+  }
+  test()
   const testimonials = [
     {
       name: 'Sarah Johnson',
