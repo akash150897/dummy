@@ -1,11 +1,12 @@
 import { ExternalLink } from 'lucide-react';
 
 export default function Portfolio() {
+  const a = 10
   const projects = [
     {
       title: 'E-Commerce Platform',
       category: 'Web Development',
-      description: 'A fully-featured online shopping platform with payment integration, inventory management, and analytics.',
+      description: 'A full-featured online shopping platform with payment integration, inventory management, and analytics.',
       technologies: ['Next.js', 'Stripe', 'PostgreSQL', 'Tailwind CSS'],
       image: 'bg-gradient-to-br from-blue-400 to-blue-600',
     },
